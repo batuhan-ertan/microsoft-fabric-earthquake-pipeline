@@ -1,3 +1,4 @@
+<img width="1586" height="892" alt="Screenshot 2026-12-22 at 00-45-20 Worldwide Earthquake Events - Report — Fabric" src="https://github.com/user-attachments/assets/3c9302b8-dd82-4c94-ac06-e8cbfe896b3b" />
 # microsoft-fabric-earthquake-pipeline
 End-to-end earthquake data engineering project using Microsoft Fabric, PySpark, Data Factory and Power BI.
 # Earthquake Data Engineering Pipeline with Microsoft Fabric
@@ -90,6 +91,11 @@ Through this project, I gained hands-on experience with:
 ## Project Screenshots
 
 Screenshots of the Lakehouse, data processing notebooks, Power BI report, and Data Factory pipeline will be included here.
+
+<img width="1822" height="1005" alt="Screenshot 2026-12-22 at 00-45-42 Earthquake_Project - Workspace — Fabric" src="https://github.com/user-attachments/assets/b270a548-9488-4d43-951a-29af76a7ddfc" />
+
+
+
 
 ## Acknowledgements
 
